@@ -17,18 +17,6 @@
 
 ---
 
-## 😵 你是不是也经历过这些？
-
-> "浏览器明明能打开 Google，为什么我的 agent 一直转圈？"
->
-> "Gemini carbon 想了 40 秒……5 分钟……1 小时，最后悄悄切回了别的模型 😭"
->
-> "我开了 5 个子代理并行读代码，下一秒**全军覆没**，全是 `429 RESOURCE_EXHAUSTED`。"
->
-> "配了个代理，结果顺手把自己 Codex 的本地网关搞崩了：`Invalid port: ':1]'`？？？"
-
-这些不是玄学，每一个都有**确定的根因**，而这个 Skill 就是从这些真实事故里一天天长出来的 —— 不是官方文档的搬运工。
-
 ## ✨ 它能帮你做什么
 
 | 🔧 能力 | 解决的问题 |
@@ -42,24 +30,20 @@
 
 ## 🚀 30 秒安装
 
-```bash
-git clone https://github.com/Lueyu/use-gemini.git
-cd use-gemini
-bash install.sh              # 自动探测 ~/.agents/skills 或 ~/.claude/skills（也可 chmod +x 后 ./install.sh）
-# Windows PowerShell 用户：
-# powershell -ExecutionPolicy Bypass -File install.ps1
-```
+**不用 clone、不用跑脚本。** 直接在你常用的 AI 编程助手里说一句话：
 
-然后**重启你的 agent**，对它说：
+> 帮我安装这个 skill：https://github.com/Lueyu/use-gemini ，按仓库里的说明装好
+
+Agent 会自己拉取仓库、把 `skills/use-gemini/` 放进它的技能目录并校验。**重启 agent** 后再说：
 
 > "帮我在 DSH 里配置 Gemini，我在中国大陆"
 
-Agent 会自动加载本 Skill，开始一轮轮问诊 → 配置 → 验证 → 调参。
+它就会加载本 Skill，自动开始问诊 → 配置 → 验证 → 调参。
 
 <details>
 <summary>📦 手动安装（点我展开）</summary>
 
-把 `skills/use-gemini/` 整个目录复制到你的 skills 目录即可：
+不依赖任何脚本：下载仓库后，把 `skills/use-gemini/` 整个目录复制到你的 skills 目录即可：
 
 - **DeepSeek Harness / Codex / 通用**：`~/.agents/skills/use-gemini/`
 - **Claude Code**：`~/.claude/skills/use-gemini/`
